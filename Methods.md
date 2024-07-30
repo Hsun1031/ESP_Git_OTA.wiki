@@ -1,3 +1,22 @@
+## 🎉init GithubReleaseOTA Object
+
+### ✨`GithubReleaseOTA(const char* username, const char* repository)` Initialize GithubReleaseOTA object with public repository
+
+- `Parameters`:
+  - `username` - `const char*`: GitHub username
+  - `repository` - `const char*`: GitHub repository
+
+### ✨`GithubReleaseOTA(const char* username, const char* repository, const char* token)` Initialize GithubReleaseOTA object with private repository
+
+- `Parameters`:
+  - `username` - `const char*`: GitHub username
+  - `repository` - `const char*`: GitHub repository
+  - `token` - `const char*`: GitHub token
+
+### 🚨`token` hint
+
+Token need `Contents` repository permissions (read), see Github API: [Get a release asset](https://docs.github.com/en/rest/releases/assets?apiVersion=2022-11-28#get-a-release-asset)
+
 ## 🔒️Setup CA Certificate
 
 ### ✨`void setCACert(const char* ca)` Set website CA (Certificate Authority)
